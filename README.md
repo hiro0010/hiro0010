@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.gif" alt="Yuna" width="100%" />
+<img src="assets/banner.jpg" alt="Yuna" width="100%" />
 
 </div>
 
